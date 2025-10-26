@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Generator",
+  "description": "A futuristic laboratory image generator using Gemini's imagen-4.0-generate-001 model. Describe a scene and watch it come to life.",
+  "requestFramePermissions": []
+}
